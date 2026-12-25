@@ -9,10 +9,10 @@ description: "Experience of Hoang Lam Nguyen: test automation engineer (SDET) at
 Feb 2026 – present
 {.dates}
 
-I work on [Air Context](https://www.jetbrains.com/help/air/air-context.html), a semantic code search service for AI coding agents.
+I work on [Air Context](https://www.jetbrains.com/air/context/), a semantic code search service for AI coding agents.
 
 - Own the performance testing framework: Kubernetes-based load tests in Python, with a load client in Kotlin.
-- Designed performance regression tests that use paired comparisons and statistical analysis to tell real slowdowns from noise.
+- Designed performance regression tests that run a baseline and a candidate version in alternating rounds and compare indexing time and search latency using confidence intervals.
 - Write end-to-end tests in Kotlin, JUnit, and Playwright for the command-line tool and its AI agent integrations on Linux, macOS, and Windows.
 
 ### QA Automation Intern

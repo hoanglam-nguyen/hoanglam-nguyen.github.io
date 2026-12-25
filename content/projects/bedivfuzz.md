@@ -1,7 +1,7 @@
 ---
 title: "BeDivFuzz"
 weight: 1
-summary: "Finds bugs in Java programs by generating structured inputs that exercise the code in many different ways, instead of repeating what is already covered."
+summary: "A structure-aware fuzzer for Java programs that aims to distribute its testing effort evenly across program behaviors, by adaptively choosing between structure-changing and structure-preserving mutations."
 params:
     role: "Lead developer · Java, JQF · First author, ICSE 2022"
     repository: https://github.com/hub-se/BeDivFuzz
