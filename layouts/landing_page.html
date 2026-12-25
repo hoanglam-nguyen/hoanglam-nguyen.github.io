@@ -1,0 +1,22 @@
+{{ define "main" }}
+<div class="landing-page-wrapper">
+    <div class="landing-page-content">
+        <div>
+            {{ .Content }}
+            {{ partial "social_links.html" . }}
+        </div>
+    </div>
+    <div class="landing-page-image">
+        {{ $photo := (.Resources.Get .Params.image).Resize "736x q85" }}
+        <img src="{{ $photo.RelPermalink }}" alt="Portrait of Hoang Lam Nguyen" width="{{ $photo.Width }}" height="{{ $photo.Height }}">
+    </div>
+</div>
+<div class="highlights">
+    {{ range .Params.highlights }}
+    <section>
+        <h2><a href="{{ .link }}">{{ .title }}</a></h2>
+        <p>{{ .text }}</p>
+    </section>
+    {{ end }}
+</div>
+{{ end }}

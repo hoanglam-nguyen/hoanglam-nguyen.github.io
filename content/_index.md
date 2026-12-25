@@ -2,8 +2,20 @@
 layout: landing_page
 image: profile.jpeg
 draft: false
+_build:
+  publishResources: false
+highlights:
+  - title: Performance testing
+    text: Load tests on Kubernetes, and regression tests that tell real slowdowns from noise.
+    link: /experience/
+  - title: End-to-end testing
+    text: Kotlin, JUnit, and Playwright tests for command-line tools and AI agent integrations.
+    link: /experience/
+  - title: Fuzzing research
+    text: Open-source fuzzers for the JVM, published at ICSE and ASE.
+    link: /projects/
 ---
 
-Hi! My name is Lam and I'm a PhD student at Humboldt-Universität zu Berlin, advised by
-[Prof. Dr. Lars Grunske](https://www.informatik.hu-berlin.de/de/Members/lars-grunske).
-My main research interest is in automated software testing, using techniques like fuzz testing, search-based software testing (SBST), and symbolic execution.
+Hi, I'm Lam. I'm a test automation engineer (SDET) at JetBrains in Berlin, where I build performance and end-to-end tests for [Air Context](https://www.jetbrains.com/help/air/air-context.html), a semantic code search service for AI coding agents.
+
+I'm also finishing my Ph.D. at Humboldt-Universität zu Berlin on fuzz testing, with first-author papers at ICSE and ASE.

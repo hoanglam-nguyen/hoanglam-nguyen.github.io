@@ -1,0 +1,58 @@
+---
+title: Experience
+description: "Experience of Hoang Lam Nguyen: test automation engineer (SDET) at JetBrains, previously researcher in automated software testing."
+---
+
+## JetBrains, Berlin
+
+### Software Test Automation Engineer (SDET)
+Feb 2026 – present
+{.dates}
+
+I work on [Air Context](https://www.jetbrains.com/help/air/air-context.html), a semantic code search service for AI coding agents.
+
+- Own the performance testing framework: Kubernetes-based load tests in Python, with a load client in Kotlin.
+- Designed performance regression tests that use paired comparisons and statistical analysis to tell real slowdowns from noise.
+- Write end-to-end tests in Kotlin, JUnit, and Playwright for the command-line tool and its AI agent integrations on Linux, macOS, and Windows.
+
+### QA Automation Intern
+Apr 2025 – Jan 2026
+{.dates}
+
+- Built end-to-end tests for CodeCanvas in the JetBrains Toolbox App.
+- Moved to the Air Context team, where I began the performance and end-to-end testing I continue today.
+
+## Research
+
+### Research Associate, Humboldt-Universität zu Berlin
+Mar 2020 – Mar 2025
+{.dates}
+
+- Developed [MoFuzz and BeDivFuzz](/projects/), two fuzzers for Java programs, and published both as first author.
+- Evaluated fuzzers on large experiment datasets with statistical tests and effect sizes, using R and Python.
+- [Supervised theses and taught](/teaching/) software engineering courses.
+
+### Visiting Research Associate, National University of Singapore
+Nov 2022 – Mar 2023
+{.dates}
+
+- Co-developed [EvoRepair](/projects/), a tool that fixes Java bugs automatically.
+
+### Student Research Assistant, Humboldt-Universität zu Berlin
+Mar 2017 – Feb 2020
+{.dates}
+
+- Built a prototype that generates test inputs using symbolic execution of Java bytecode.
+
+## Education
+
+- **Ph.D. Computer Science**, Humboldt-Universität zu Berlin, since 2020 (thesis in preparation)
+- **M.Sc. Computer Science**, Humboldt-Universität zu Berlin, 2017–2020, with a semester at the University of Toronto
+- **B.Sc. Computer Science**, Humboldt-Universität zu Berlin, 2013–2017
+
+## Skills
+
+- **Languages:** Kotlin, Java, Python, R, Bash
+- **Testing:** JUnit, pytest, Playwright, Selenium, load testing, fuzz testing
+- **Infrastructure:** Linux, Docker, Kubernetes, Helm, Google Cloud, TeamCity, GitHub Actions
+- **Data and monitoring:** PostgreSQL, Prometheus, Grafana, pandas, SciPy

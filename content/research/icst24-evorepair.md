@@ -9,5 +9,5 @@ params:
     publication: https://www.computer.org/csdl/proceedings-article/icst/2024/081800a105/1ZKz4zxEBiw
     preprint: icst2024-evorepair.pdf
     artifact: "https://figshare.com/articles/software/Artifact_of_i_Evolutionary_Testing_for_Program_Repair_i_/22774115"
-    note: This work was done as part of a research internship at the National University of Singapore (NUS).
+    note: This work was done during my research visit at the National University of Singapore (NUS).
 ---

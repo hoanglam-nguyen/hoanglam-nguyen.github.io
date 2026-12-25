@@ -1,15 +1,73 @@
+/* Self-hosted fonts (SIL Open Font License, see static/fonts/OFL-*.txt) */
+@font-face { font-family: "Inconsolata"; font-display: swap; src: url("/fonts/inconsolata-400-latin.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans Pro"; font-weight: 400; font-display: swap; src: url("/fonts/source-sans-3-400-latin.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans Pro"; font-weight: 700; font-display: swap; src: url("/fonts/source-sans-3-700-latin.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans Pro"; font-weight: 400; font-display: swap; src: url("/fonts/source-sans-3-400-latin-ext.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Source Sans Pro"; font-weight: 700; font-display: swap; src: url("/fonts/source-sans-3-700-latin-ext.woff2") format("woff2"); unicode-range: U+0100-024F; }
+
+/* Keep the header in the same place on every page */
+.middle { vertical-align: top; }
+
+.dates {
+    font-size: medium;
+    margin: 0 0 0.6em;
+    opacity: 0.8;
+}
+
+main h3 {
+    font-size: 20px;
+    margin-bottom: 0;
+}
+
+.social-links {
+    padding: 0;
+    margin: 1em 0 0;
+}
+
+.social-links li {
+    display: inline-block;
+    margin-right: 1.2em;
+}
+
+footer .social-links {
+    font-size: medium;
+    margin: 0 auto;
+}
+
+footer .social-links li { margin: 0; }
+
+.landing-page-content > div > :first-child { margin-top: 0; }
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5em;
+    margin-top: 2.5em;
+}
+
+.highlights h2 {
+    font-size: 20px;
+    margin: 0 0 0.3em;
+}
+
+.highlights p {
+    font-size: 18px;
+    line-height: 1.45;
+    margin: 0;
+}
+
+.project { margin-top: 2em; }
+.project h2 { margin: 0 0 0.2em; }
+.project p { margin-top: 0; margin-bottom: 0.2em; }
+
+.post + .post { margin-top: 2em; }
+
 .header-subtitle {
     font-size: medium;
     line-height: 1.5;
 }
 
 .post-line {
-    margin-bottom: 0.5rem;
-    display: flex;
-    align-items: baseline;
-}
-
-.tag-line {
     margin-bottom: 0.5rem;
     display: flex;
     align-items: baseline;
@@ -46,31 +104,29 @@
     font-family: "Inconsolata";
 }
 
-.project-box {
-    margin-left: 20px;
-}
-
-.project-title {
-    font-size: x-large;
-    font-weight: 700;
-}
-
-.tag-title {
-    margin: 0;
-}
-
 .paper-authors {
     font-size: medium;
-    color: var(--content-secondary);
+    line-height: 1.5;
 }
 
 .paper-booktitle {
     font-size: medium;
+    line-height: 1.5;
     margin: 0 !important;
     font-style: italic;
-    color: var(--content-secondary);
 }
 
-.list-container {
-    padding-bottom: 3rem;
+/* Phones: keep last, so that it overrides the rules above */
+@media only screen and (max-width: 600px) {
+    header { margin-top: 32px; }
+    header .title { font-size: 36px; }
+    nav { padding: 0.5em 0; }
+    nav ul { display: flex; justify-content: space-between; }
+    nav li { display: inline-block; font-size: 18px; }
+    .landing-page-content .social-links { font-size: 18px; }
+    .landing-page-content .social-links li { margin-right: 0.9em; }
+    .landing-page-content .social-links li:last-child { margin-right: 0; }
+    .landing-page-image { width: 60%; }
+    .highlights { grid-template-columns: 1fr; }
+    .paper-venue { min-width: 72px; max-width: 72px; text-align: left; padding-right: 0.5rem; font-size: medium; }
 }

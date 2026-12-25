@@ -1,15 +1,7 @@
-
 {{ define "main" }}
-<script async defer src="https://buttons.github.io/buttons.js"></script>
-<p>
-    Throughout my research, I have worked on the development of several open source projects, building upon popular research tools such as
-    <a href="https://github.com/rohanpadhye/JQF">JQF</a> (coverage-guided fuzzing),
-    <a href="https://github.com/EvoSuite/evosuite">EvoSuite</a> (search-based unit test generation), and
-    <a href="https://github.com/javapathfinder/jpf-symbc">Symbolic PathFinder </a> (symbolic execution).
-</p>
-{{  range $i, $e := .Data.Pages }}
-    <br>
-    {{ partial "project_li.html" $e }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{ range .Pages }}
+    {{ partial "project_li.html" . }}
 {{ end }}
-
 {{ end }}

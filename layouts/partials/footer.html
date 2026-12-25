@@ -1,0 +1,4 @@
+{{/* The home page already shows these links below the introduction. */}}
+{{ if not .IsHome }}
+<footer>{{ partial "social_links.html" . }}</footer>
+{{ end }}

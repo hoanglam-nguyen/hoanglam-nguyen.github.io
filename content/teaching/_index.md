@@ -1,49 +1,18 @@
 ---
 title: "Teaching"
+description: "Theses supervised and courses taught by Hoang Lam Nguyen at Humboldt-Universität zu Berlin, 2020–2025."
 ---
 
-# Supervised Student Theses
-- Quickly Filtering Inputs for Semantic Fuzzing
-  - Felix Kummer, Bachelor Thesis
-- Generator-based Fuzzing with Input Features
-  - Roman Kraus, Master Thesis
-- Enhanced Input Diversity by Hashing in Generator-based Fuzzing
-  - Johannes Brosz, Bachelor Thesis
-- Improving Code Instrumentation to Circumvent Roadblocks in Generator-based Fuzzing
-  - Adrian Schiller, Bachelor Thesis
+I taught and supervised students at Humboldt-Universität zu Berlin from 2020 to 2025.
 
-------------------
-# Teaching Assistance
-## Winter 2024/25
-- [Seminar] Human-in-the-Loop in Software Engineering
+## Supervised theses
+- Generator-based Fuzzing with Input Features (Roman Kraus, Master), [published at SBFT 2024](https://dl.acm.org/doi/10.1145/3643659.3643925)
+- Quickly Filtering Inputs for Semantic Fuzzing (Felix Kummer, Bachelor)
+- Enhanced Input Diversity by Hashing in Generator-based Fuzzing (Johannes Brosz, Bachelor)
+- Improving Code Instrumentation to Circumvent Roadblocks in Generator-based Fuzzing (Adrian Schiller, Bachelor)
 
-## Summer 2024
-- [Guest Lecture] Software Engineering II
-
-## Winter 2023/24
-- [Semester Project] Automated Test Case Generation with Generator-based Fuzzing
-
-## Summer 2023
-- [Guest Lecture + Project Supervision] Software Engineering II
-
-## Winter 2022/23
-- [Exercise] Research Methods in Computer Science
-
-## Summer 2022
-- [Guest Lecture + Project Supervision] Software Engineering II
-- [Seminar] Selected Topics in Software Engineering
-
-## Winter 2021/22
-- [Exercise] Research Methods in Computer Science
-- [Seminar] Automated Software Engineering
-
-## Summer 2021
-- [Guest Lecture + Project Supervision] Software Engineering II
-- [Seminar] Debugging and Automated Program Repair
-
-## Winter 2020/21
-- [Seminar] Automated Software Engineering
-- [Semester Project] Semantic Code Search with Natural Language Queries
-
-## Summer 2020
-- [Seminar] Debugging and Automated Program Repair
+## Courses
+- **Software Engineering II:** guest lectures and project supervision, 2021–2024
+- **Research Methods in Computer Science:** exercises, 2021–2023
+- **Semester projects:** Automated Test Case Generation with Generator-based Fuzzing; Semantic Code Search with Natural Language Queries
+- **Seminars:** Automated Software Engineering; Debugging and Automated Program Repair; Selected Topics in Software Engineering; Human-in-the-Loop in Software Engineering
