@@ -12,6 +12,21 @@
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="apple-touch-icon" href="/favicon.png">
 
+    <!-- Set the theme before the page is drawn: saved choice first, then the system setting -->
+    <script>
+        (function () {
+            var root = document.documentElement, system = matchMedia("(prefers-color-scheme: dark)");
+            function saved() { try { return localStorage.getItem("theme"); } catch (e) { return null; } }
+            function apply() { root.dataset.theme = saved() || (system.matches ? "dark" : "light"); }
+            apply();
+            system.addEventListener("change", apply);
+            window.toggleTheme = function () {
+                root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+                try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+            };
+        })();
+    </script>
+
     <!-- Preview card for shared links -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="{{ $title }}">
@@ -22,6 +37,9 @@
 
     <!-- Theme styles first, so that assets/styles.css can override them -->
     {{ $theme_css := resources.Get "styles.scss" | resources.ExecuteAsTemplate "styles.scss" . | css.Sass }}
+    <!-- The theme only follows the system setting. Scope its dark rules to data-theme instead, so that the toggle can control them. -->
+    {{ $scoped := replace $theme_css.Content "@media (prefers-color-scheme: dark)" ":root[data-theme=dark]" }}
+    {{ $theme_css = resources.FromString "theme.scss" $scoped | css.Sass }}
     {{ $style := slice $theme_css (resources.Get "styles.css") | resources.Concat "assets/css/main.css" | minify | fingerprint }}
     <link rel="stylesheet" href="{{ $style.RelPermalink }}">
 </head>

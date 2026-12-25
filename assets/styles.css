@@ -8,6 +8,25 @@
 /* Keep the header in the same place on every page */
 .middle { vertical-align: top; }
 
+/* Light/dark toggle, hidden when JavaScript is off */
+:root { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }
+:root:not([data-theme]) .theme-toggle { display: none; }
+.inner { position: relative; }
+
+.theme-toggle {
+    position: absolute;
+    top: 12px;
+    right: 8px;
+    padding: 8px;
+    line-height: 0;
+    background: none;
+    color: #2B2B2B;
+    cursor: pointer;
+}
+
+[data-theme=dark] .theme-toggle { color: #f1f1f1; }
+
 .dates {
     font-size: medium;
     margin: 0 0 0.6em;
@@ -118,7 +137,9 @@ footer .social-links li { margin: 0; }
 
 /* Phones: keep last, so that it overrides the rules above */
 @media only screen and (max-width: 600px) {
-    header { margin-top: 32px; }
+    header { margin-top: 44px; }
+    .theme-toggle { top: -38px; }
+    [data-theme=dark] nav { border-color: #f1f1f1; }
     header .title { font-size: 36px; }
     nav { padding: 0.5em 0; }
     nav ul { display: flex; justify-content: space-between; }
