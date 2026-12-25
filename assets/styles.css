@@ -5,6 +5,14 @@
 @font-face { font-family: "Source Sans Pro"; font-weight: 400; font-display: swap; src: url("/fonts/source-sans-3-400-latin-ext.woff2") format("woff2"); unicode-range: U+0100-024F; }
 @font-face { font-family: "Source Sans Pro"; font-weight: 700; font-display: swap; src: url("/fonts/source-sans-3-700-latin-ext.woff2") format("woff2"); unicode-range: U+0100-024F; }
 
+/* Text size and measure: 18px text at about 75-80 characters per line */
+body { font-size: 18px; }
+.inner { max-width: 712px; }
+header .title { font-size: 46px; }
+nav li { font-size: 20px; }
+nav li + li:before { padding: 16px; }
+main li { margin-bottom: 0.4em; }
+
 /* Keep the header in the same place on every page */
 .middle { vertical-align: top; }
 
@@ -16,7 +24,7 @@
 
 .theme-toggle {
     position: absolute;
-    top: 12px;
+    top: 7px;
     right: 8px;
     padding: 8px;
     line-height: 0;
@@ -27,7 +35,7 @@
 
 /* Headings: large page title, colored section names with a line, plain item titles */
 main h1 {
-    font-size: 32px;
+    font-size: 28px;
     line-height: 1.2;
 }
 
@@ -44,13 +52,14 @@ nav:has([aria-current]) ~ main > h1 {
 nav:has([aria-current]) ~ main > h1 + * { margin-top: 0; }
 
 main h2 {
+    font-size: 21px;
     color: var(--accent);
     border-bottom: 1px solid var(--line);
     padding-bottom: 0.2em;
 }
 
 main h3 {
-    font-size: 20px;
+    font-size: 18px;
     margin-bottom: 0.3em;
 }
 
@@ -102,6 +111,7 @@ footer .social-links {
 }
 
 footer .social-links li { margin: 0; }
+footer .social-links a { display: inline-block; padding: 4px 0; }
 
 .landing-page-content > div > :first-child { margin-top: 0; }
 
@@ -113,13 +123,13 @@ footer .social-links li { margin: 0; }
 }
 
 .highlights h2 {
-    font-size: 20px;
+    font-size: 18px;
     margin: 0 0 0.3em;
 }
 
 .highlights p {
-    font-size: 18px;
-    line-height: 1.45;
+    font-size: 16px;
+    line-height: 1.5;
     margin: 0;
 }
 
@@ -128,6 +138,8 @@ footer .social-links li { margin: 0; }
 .project p { margin-top: 0; margin-bottom: 0.2em; }
 
 .post + .post { margin-top: 2em; }
+.post-line .mini-abstract { margin-top: 0.35rem; }
+.post-line .line-link { margin-top: 0.35rem; }
 
 .header-subtitle {
     font-size: medium;
@@ -184,11 +196,12 @@ footer .social-links li { margin: 0; }
     header { margin-top: 44px; }
     .theme-toggle { top: -38px; }
     nav { border-color: var(--line); }
-    header .title { font-size: 36px; }
+    header .title { font-size: 34px; }
     nav { padding: 0.5em 0; }
     nav ul { display: flex; justify-content: space-between; }
-    nav li { display: inline-block; font-size: 18px; }
-    .landing-page-content .social-links { font-size: 18px; }
+    nav li { display: inline-block; font-size: 17px; }
+    nav li + li:before { padding: 0; }
+    .landing-page-content .social-links { font-size: 17px; }
     .landing-page-content .social-links li { margin-right: 0.9em; }
     .landing-page-content .social-links li:last-child { margin-right: 0; }
     .landing-page-image { width: 60%; }

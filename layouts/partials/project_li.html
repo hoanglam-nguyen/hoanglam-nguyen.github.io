@@ -2,6 +2,6 @@
     <h2 id="{{ .File.ContentBaseName }}">{{ .Title }}</h2>
     <p>{{ .Summary }}</p>
     <p class="meta">{{ .Params.role }}</p>
-    <a class="line-link" href="{{ .Params.repository }}">[GitHub]</a>
-    <a class="line-link" href="{{ .Params.publication }}">[Paper]</a>
+    <a class="line-link" href="{{ .Params.repository }}" aria-label="GitHub: {{ .Title }}">[GitHub]</a>
+    <a class="line-link" href="{{ .Params.publication }}" aria-label="Paper: {{ .Title }}">[Paper]</a>
 </article>

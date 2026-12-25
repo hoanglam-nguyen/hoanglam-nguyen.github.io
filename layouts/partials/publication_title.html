@@ -11,17 +11,17 @@
         <p class="mini-abstract">Note: {{ .Params.note }} </p>
         {{ end }}
         {{ if gt (len .Content) 0 }}
-            <a class="line-link" href="{{ .RelPermalink }}">[Details]</a>
+            <a class="line-link" href="{{ .RelPermalink }}" aria-label="Details: {{ .Title }}">[Details]</a>
         {{ end }}
-        <a class="line-link" href="{{ .Params.publication }}">[Publication]</a>
+        <a class="line-link" href="{{ .Params.publication }}" aria-label="Publication: {{ .Title }}">[Publication]</a>
         {{ if isset .Params "preprint" }}
-        <a class="line-link" href="/preprints/{{ .Params.preprint }}">[Preprint]</a>
+        <a class="line-link" href="/preprints/{{ .Params.preprint }}" aria-label="Preprint: {{ .Title }}">[Preprint]</a>
         {{ end }}
         {{ if isset .Params "artifact" }}
-            <a class="line-link" href="{{ .Params.artifact }}">[Artifact]</a>
+            <a class="line-link" href="{{ .Params.artifact }}" aria-label="Artifact: {{ .Title }}">[Artifact]</a>
         {{ end }}
         {{ if isset .Params "repository" }}
-            <a class="line-link" href="{{ .Params.repository }}">[Repository]</a>
+            <a class="line-link" href="{{ .Params.repository }}" aria-label="Repository: {{ .Title }}">[Repository]</a>
         {{ end }}
     </div>
 </div>
