@@ -9,8 +9,8 @@
 .middle { vertical-align: top; }
 
 /* Light/dark toggle, hidden when JavaScript is off */
-:root { color-scheme: light; }
-:root[data-theme=dark] { color-scheme: dark; }
+:root { color-scheme: light; --text: #2B2B2B; --muted: #63666A; --accent: #44617B; --line: #C9CFD4; }
+:root[data-theme=dark] { color-scheme: dark; --text: #E6E6E6; --muted: #A9AFB5; --accent: #9DBDD1; --line: #4A5056; }
 :root:not([data-theme]) .theme-toggle { display: none; }
 .inner { position: relative; }
 
@@ -21,22 +21,58 @@
     padding: 8px;
     line-height: 0;
     background: none;
-    color: #2B2B2B;
+    color: var(--text);
     cursor: pointer;
 }
 
-[data-theme=dark] .theme-toggle { color: #f1f1f1; }
+/* Headings: large page title, colored section names with a line, plain item titles */
+main h1 {
+    font-size: 32px;
+    line-height: 1.2;
+}
 
-.dates {
-    font-size: medium;
-    margin: 0 0 0.6em;
-    opacity: 0.8;
+main h2 {
+    color: var(--accent);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 0.2em;
 }
 
 main h3 {
     font-size: 20px;
-    margin-bottom: 0;
+    margin-bottom: 0.3em;
 }
+
+.project h2,
+.highlights h2 {
+    color: inherit;
+    border: none;
+    padding: 0;
+}
+
+.with-dates {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    column-gap: 1em;
+}
+
+.meta {
+    font-size: medium;
+    font-weight: 400;
+    color: var(--muted);
+}
+
+nav a[aria-current]::after { width: 100%; }
+
+main h2 + h3 { margin-top: 1em; }
+
+/* Venue labels explain themselves on hover, but they are not links */
+abbr { text-decoration: none; }
+
+.paper-authors strong { color: var(--text); }
+
+footer { border-color: var(--line); }
 
 .social-links {
     padding: 0;
@@ -110,6 +146,8 @@ footer .social-links li { margin: 0; }
 
 .paper-title {
     margin: 0;
+    font-weight: 700;
+    line-height: 1.4;
 }
 
 .mini-abstract {
@@ -126,20 +164,14 @@ footer .social-links li { margin: 0; }
 .paper-authors {
     font-size: medium;
     line-height: 1.5;
-}
-
-.paper-booktitle {
-    font-size: medium;
-    line-height: 1.5;
-    margin: 0 !important;
-    font-style: italic;
+    color: var(--muted);
 }
 
 /* Phones: keep last, so that it overrides the rules above */
 @media only screen and (max-width: 600px) {
     header { margin-top: 44px; }
     .theme-toggle { top: -38px; }
-    [data-theme=dark] nav { border-color: #f1f1f1; }
+    nav { border-color: var(--line); }
     header .title { font-size: 36px; }
     nav { padding: 0.5em 0; }
     nav ul { display: flex; justify-content: space-between; }

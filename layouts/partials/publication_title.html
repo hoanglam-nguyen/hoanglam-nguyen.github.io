@@ -1,5 +1,5 @@
 <div class="post-line">
-    <p class="paper-venue">{{ .Param "venue" }}</p>
+    <p class="paper-venue"><abbr title="{{ .Param "booktitle" }}">{{ .Param "venue" }}</abbr></p>
 
     <div>
         <p class="paper-title">
@@ -7,7 +7,6 @@
         </p>
         <p class="paper-authors"> {{ .Param "authors" | markdownify }} </p>
         <p class="mini-abstract"> {{ .Summary }} </p>
-        <p class="paper-booktitle"> {{ .Param "booktitle" | markdownify }} </p>
         {{ if isset .Params "note" }}
         <p class="mini-abstract">Note: {{ .Params.note }} </p>
         {{ end }}

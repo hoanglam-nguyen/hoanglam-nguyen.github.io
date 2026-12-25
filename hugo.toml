@@ -28,6 +28,8 @@ background_color = "#fcfbf9"
 text_color = "#2B2B2B"
 link_color = "#44617B"
 link_color_dark = "#9DBDD1"
+background_color_dark = "#1E2124"
+text_color_dark = "#E6E6E6"
 
 [params.social.linkedin]
 name = "LinkedIn"

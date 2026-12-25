@@ -1,0 +1,2 @@
+{{- /* Supports "### Job title {dates="Feb 2026 – present"}", shown on the right of the heading. */ -}}
+<h{{ .Level }} id="{{ .Anchor | safeURL }}"{{ with .Attributes.dates }} class="with-dates"{{ end }}><span>{{ .Text | safeHTML }}</span>{{ with .Attributes.dates }} <span class="meta">{{ . }}</span>{{ end }}</h{{ .Level }}>

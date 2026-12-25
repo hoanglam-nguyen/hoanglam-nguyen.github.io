@@ -5,9 +5,7 @@ description: "Experience of Hoang Lam Nguyen: test automation engineer (SDET) at
 
 ## JetBrains, Berlin
 
-### Software Test Automation Engineer (SDET)
-Feb 2026 – present
-{.dates}
+### Software Test Automation Engineer (SDET) {dates="Feb 2026 – present"}
 
 I work on [Air Context](https://www.jetbrains.com/air/context/), a semantic code search service for AI coding agents.
 
@@ -15,32 +13,24 @@ I work on [Air Context](https://www.jetbrains.com/air/context/), a semantic code
 - Designed performance regression tests that run a baseline and a candidate version in alternating rounds and compare indexing time and search latency using confidence intervals.
 - Write end-to-end tests in Kotlin, JUnit, and Playwright for the command-line tool and its AI agent integrations on Linux, macOS, and Windows.
 
-### QA Automation Intern
-Apr 2025 – Jan 2026
-{.dates}
+### QA Automation Intern {dates="Apr 2025 – Jan 2026"}
 
 - Built end-to-end tests for CodeCanvas in the JetBrains Toolbox App.
 - Moved to the Air Context team, where I began the performance and end-to-end testing I continue today.
 
 ## Research
 
-### Research Associate, Humboldt-Universität zu Berlin
-Mar 2020 – Mar 2025
-{.dates}
+### Research Associate, Humboldt-Universität zu Berlin {dates="Mar 2020 – Mar 2025"}
 
 - Developed [MoFuzz](/projects/#mofuzz) and [BeDivFuzz](/projects/#bedivfuzz), two fuzzers for Java programs, and published both as first author.
 - Evaluated fuzzers on large experiment datasets with statistical tests and effect sizes, using R and Python.
 - [Supervised theses and taught](/teaching/) software engineering courses.
 
-### Visiting Research Associate, National University of Singapore
-Nov 2022 – Mar 2023
-{.dates}
+### Visiting Research Associate, National University of Singapore {dates="Nov 2022 – Mar 2023"}
 
 - Co-developed [EvoRepair](/projects/#evorepair), a tool that fixes Java bugs automatically.
 
-### Student Research Assistant, Humboldt-Universität zu Berlin
-Mar 2017 – Feb 2020
-{.dates}
+### Student Research Assistant, Humboldt-Universität zu Berlin {dates="Mar 2017 – Feb 2020"}
 
 - Developed [jpf-shadow](/projects/#jpf-shadow), a prototype that uses symbolic execution of Java bytecode to generate test inputs exposing behavioral differences between two program versions.
 - The tool contributed to three publications: [HyDiff](/research/#icse20-hydiff) (ICSE 2020), and workshop papers on [shadow symbolic execution](/research/#jpf17-shadow) (JPF 2017) and [complete shadow symbolic execution](/research/#jpf19-shadow) (JPF 2019).
