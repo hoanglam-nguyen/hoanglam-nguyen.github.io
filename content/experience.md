@@ -28,7 +28,7 @@ Apr 2025 – Jan 2026
 Mar 2020 – Mar 2025
 {.dates}
 
-- Developed [MoFuzz and BeDivFuzz](/projects/), two fuzzers for Java programs, and published both as first author.
+- Developed [MoFuzz](/projects/#mofuzz) and [BeDivFuzz](/projects/#bedivfuzz), two fuzzers for Java programs, and published both as first author.
 - Evaluated fuzzers on large experiment datasets with statistical tests and effect sizes, using R and Python.
 - [Supervised theses and taught](/teaching/) software engineering courses.
 
@@ -36,7 +36,7 @@ Mar 2020 – Mar 2025
 Nov 2022 – Mar 2023
 {.dates}
 
-- Co-developed [EvoRepair](/projects/), a tool that fixes Java bugs automatically.
+- Co-developed [EvoRepair](/projects/#evorepair), a tool that fixes Java bugs automatically.
 
 ### Student Research Assistant, Humboldt-Universität zu Berlin
 Mar 2017 – Feb 2020
