@@ -11,7 +11,8 @@ I work on [Air Context](https://www.jetbrains.com/air/context/), a semantic code
 
 - Own the performance testing framework: Kubernetes-based load tests in Python, with a load client in Kotlin.
 - Designed performance regression tests that run a baseline and a candidate version in alternating rounds and compare indexing time and search latency using confidence intervals.
-- Write end-to-end tests in Kotlin, JUnit, and Playwright for the command-line tool and its AI agent integrations on Linux, macOS, and Windows.
+- Write end-to-end tests in Kotlin, JUnit, and Playwright for the command-line tool and MCP server on Linux, macOS, and Windows.
+- Build tests that run Claude Code and Codex agents in cloud tasks and verify their use of semantic code search.
 
 ### QA Automation Intern {dates="Apr 2025 – Jan 2026"}
 
