@@ -6,7 +6,7 @@ _build:
   publishResources: false
 highlights:
   - title: Performance testing
-    text: Kubernetes-based load tests, and automated regression tests that compare new versions against a baseline.
+    text: Kubernetes-based load tests, and regression tests against a baseline version.
   - title: End-to-end testing
     text: Kotlin, JUnit, and Playwright tests for command-line tools and AI agent integrations.
   - title: Fuzzing research
