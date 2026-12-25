@@ -46,6 +46,7 @@ I work on [Air Context](https://www.jetbrains.com/air/context/), a semantic code
 
 - **Testing:** Test automation, performance and load testing, AI agent testing, fuzz testing
 - **Languages:** Python, Kotlin, Java, R, Bash
-- **Frameworks:** Playwright, JUnit, pytest, Selenium
+- **Frameworks:** Playwright, JUnit, pytest, Allure, JQF, Kotlin coroutines
 - **Infrastructure:** Kubernetes, Google Cloud, TeamCity, Docker, Helm, GitHub Actions, Linux
-- **Data and monitoring:** Statistical analysis, PostgreSQL, Grafana, Prometheus, pandas, SciPy
+- **Data analysis:** Statistical testing, NumPy, SciPy, pandas, tidyverse
+- **Databases and monitoring:** PostgreSQL, Grafana, Prometheus
