@@ -1,5 +1,5 @@
 ---
-title: "JPF-Shadow"
+title: "jpf-shadow"
 weight: 4
 summary: "Finds inputs for which two versions of a Java program behave differently, which helps catch regressions after a code change."
 params:

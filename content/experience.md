@@ -42,8 +42,8 @@ Nov 2022 – Mar 2023
 Mar 2017 – Feb 2020
 {.dates}
 
-- Developed a [prototype](/projects/#jpf-shadow) that uses symbolic execution of Java bytecode to generate test inputs exposing behavioral differences between two program versions.
-- The prototype contributed to three publications: [HyDiff](/research/#icse20-hydiff) (ICSE 2020), and workshop papers on [shadow symbolic execution](/research/#jpf17-shadow) (JPF 2017) and [complete shadow symbolic execution](/research/#jpf19-shadow) (JPF 2019).
+- Developed [jpf-shadow](/projects/#jpf-shadow), a prototype that uses symbolic execution of Java bytecode to generate test inputs exposing behavioral differences between two program versions.
+- The tool contributed to three publications: [HyDiff](/research/#icse20-hydiff) (ICSE 2020), and workshop papers on [shadow symbolic execution](/research/#jpf17-shadow) (JPF 2017) and [complete shadow symbolic execution](/research/#jpf19-shadow) (JPF 2019).
 
 ## Education
 
